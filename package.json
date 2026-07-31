@@ -1,0 +1,21 @@
+{
+  "name": "bodytracking",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev -w @bodytracking/web",
+    "dev:api": "npm run dev -w @bodytracking/api",
+    "build": "npm run build --workspaces",
+    "lint": "npm run lint --workspaces"
+  },
+  "devDependencies": {
+    "@types/node": "^22.8.7"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "downloadedAt": "2026-07-31T14:13:25.632Z",
+  "source": "Pexels and Samplelib",
+  "assets": [
+    {
+      "kind": "image",
+      "name": "sample-person-standing.jpg",
+      "url": "https://images.pexels.com/photos/936075/pexels-photo-936075.jpeg?auto=compress&cs=tinysrgb&w=1280",
+      "filePath": "public/test-media/sample-person-standing.jpg"
+    },
+    {
+      "kind": "image",
+      "name": "sample-workout-floor.jpg",
+      "url": "https://images.pexels.com/photos/1552242/pexels-photo-1552242.jpeg?auto=compress&cs=tinysrgb&w=1280",
+      "filePath": "public/test-media/sample-workout-floor.jpg"
+    },
+    {
+      "kind": "video",
+      "name": "sample-fitness-1.mp4",
+      "url": "https://samplelib.com/lib/preview/mp4/sample-5s.mp4",
+      "filePath": "public/test-media/sample-fitness-1.mp4"
+    },
+    {
+      "kind": "video",
+      "name": "sample-fitness-2.mp4",
+      "url": "https://samplelib.com/lib/preview/mp4/sample-10s.mp4",
+      "filePath": "public/test-media/sample-fitness-2.mp4"
+    }
+  ]
+}
